@@ -16,7 +16,7 @@ header #logo {
 header #headerText {
     grid-column: 2/2;
     grid-row: 1/1;
-    place-self: center end;
+    place-self: center;
 }
 header p { 
     color: #ffffff;
